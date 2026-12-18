@@ -1,94 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Keny sweet</title>
-    <link rel="stylesheet" href="assets/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keny Sweets | Postres artesanales</title>
+  <meta name="description" content="Keny Sweets: postres artesanales para endulzar tu día. Elige tus favoritos, arma tu pedido y envíalo en un clic.">
+  <meta name="theme-color" content="#140c0a">
+  <link rel="icon" href="assets/img/logo.webp" type="image/webp">
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    
-    <div class="container">
+  <a class="salto" href="#postres">Saltar al contenido</a>
 
-        <nav class="sidebar">
-            <div class="logo">
-              <img src="assets/img/logo postre.png" alt="logo">
-            </div>
+  <header class="nav" id="nav">
+    <div class="nav-in">
+      <a class="logo" href="#inicio" aria-label="Keny Sweets, inicio">
+        <img src="assets/img/logo.webp" alt="" width="44" height="41"><span>Keny <b>Sweets</b></span>
+      </a>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#postres">Postres</a>
+        <a href="#proceso">Cómo los hacemos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav-r">
+        <button id="abrirCarro" class="carro-btn" type="button" aria-label="Abrir mi pedido">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 12H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span id="carroN" class="n" hidden>0</span>
+        </button>
+        <button id="burger" class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
 
-            <ul>
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#postres">Postres</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+  <main>
+    <section id="inicio" class="hero">
+      <span class="chispa" style="--x:8%;--y:22%;--c:#f4b6c2;--d:7s;--r:20deg"></span>
+      <span class="chispa" style="--x:18%;--y:70%;--c:#e0a458;--d:9s;--r:-35deg"></span>
+      <span class="chispa" style="--x:44%;--y:12%;--c:#fff1d6;--d:8s;--r:70deg"></span>
+      <span class="chispa" style="--x:52%;--y:84%;--c:#f4b6c2;--d:10s;--r:5deg"></span>
+      <span class="chispa" style="--x:90%;--y:16%;--c:#e0a458;--d:6s;--r:-60deg"></span>
+      <span class="chispa" style="--x:94%;--y:74%;--c:#fff1d6;--d:11s;--r:40deg"></span>
 
-        <main class="content">
-            <section id="inicio" class="hero">
-            <div class="hero-text">
-                <h1>Bienvenido a Keny Sweets</h1>
-                <p>Los mejores postres artesanales para endulzar tu día.</p>
-               <a href="#tienda" class="btn-principal">
-                    Comprar Ahora
-                </a>
-            </div>
+      <div class="hero-in">
+        <div class="hero-text">
+          <p class="etiqueta">Postres artesanales</p>
+          <h1>Bienvenido a <span class="brillo">Keny Sweets</span></h1>
+          <p class="sub">Los mejores postres artesanales para endulzar tu día. Hechos a mano, uno a uno.</p>
+          <div class="cta">
+            <a href="#postres" class="btn-principal">Comprar ahora</a>
+            <a href="#proceso" class="btn-sec">Cómo los hacemos</a>
+          </div>
+          <ul class="datos">
+            <li><b>100%</b><span>artesanal</span></li>
+            <li><b>4</b><span>favoritos</span></li>
+            <li><b>Hoy</b><span>hechos al momento</span></li>
+          </ul>
+        </div>
+        <div class="hero-img">
+          <div class="aro" aria-hidden="true"></div>
+          <img src="assets/img/portada.webp" alt="Cheesecake con frutillas y salsa en un plato blanco" width="712" height="580" fetchpriority="high">
+        </div>
+      </div>
+    </section>
 
-            <img src="assets/img/portadapostre.png"
-                alt="portada">
-        </section>
-
-
-            <section id="postres">
-                <h2>Nuestros Postres</h2>
-
-                <div class="galeria">
-
-                    <div class="card">
-                        <img src="assets/img/postre1.png" alt="Volcán de Caramelo">
-                        <h3>Volcán de Caramelo</h3>
-                        
-                    </div>
-
-                    <div class="card">
-                        <img src="assets/img/postre2.png" alt="Tentación de Cereza">
-                        <h3>Tentación de Cereza</h3>
-                       
-                    </div>
-
-                    <div class="card">
-                        <img src="assets/img/postre3.png" alt="Cheesecake Supremo">
-                        <h3>Cheesecake Supremo</h3>
-                       
-                    </div>
-
-                    <div class="card">
-                        <img src="assets/img/postre4.png" alt="Dulce Pausa">
-                        <h3>Dulce Pausa</h3>
-                        
-                    </div>
-
-                </div>
-            </section>
-
-            
-
-        </main>
-
+    <div class="cinta" aria-hidden="true">
+      <div class="cinta-pista">
+        <span>Volcán de Caramelo</span><i>✦</i><span>Tentación de Cereza</span><i>✦</i><span>Cheesecake Supremo</span><i>✦</i><span>Dulce Pausa</span><i>✦</i>
+        <span>Volcán de Caramelo</span><i>✦</i><span>Tentación de Cereza</span><i>✦</i><span>Cheesecake Supremo</span><i>✦</i><span>Dulce Pausa</span><i>✦</i>
+      </div>
     </div>
 
-    <footer id="contacto">
-        <div>
-            <h3>Contacto</h3>
-            <p>💌 kenysweets@gmail.com</p>
-            <p>☎️ +56 9 2880 4757</p>
-        </div>
+    <section id="postres" class="seccion">
+      <div class="titulo rv"><p class="etiqueta">La carta</p><h2>Nuestros Postres</h2><p>Toca una tarjeta para ver el detalle y agrégala a tu pedido.</p></div>
+      <div class="galeria" id="galeria"></div>
+    </section>
 
-        <div>
-            <h3>Redes Sociales</h3>
-            <a href="#">Instagram</a>
-            <a href="#">Facebook</a>
-            <a href="#">TikTok</a>
-        </div>
-    </footer>
+    <section id="proceso" class="seccion proceso">
+      <div class="titulo rv"><p class="etiqueta">Paso a paso</p><h2>Cómo los hacemos</h2></div>
+      <ol class="pasos">
+        <li class="rv"><span class="num">1</span><h3>Ingredientes de verdad</h3><p>Chocolate, mantequilla y fruta de temporada. Sin atajos.</p></li>
+        <li class="rv" style="--delay:.12s"><span class="num">2</span><h3>Hechos al momento</h3><p>Cada postre se arma el día que lo pides, para que llegue fresco.</p></li>
+        <li class="rv" style="--delay:.24s"><span class="num">3</span><h3>Listos para compartir</h3><p>Empacados con cariño. Tú solo disfrutas.</p></li>
+      </ol>
+    </section>
+  </main>
 
+  <footer id="contacto" class="pie">
+    <div class="pie-in">
+      <div class="rv">
+        <h3>Contacto</h3>
+        <p>💌 <a href="mailto:kenysweets@gmail.com">kenysweets@gmail.com</a></p>
+        <p>☎️ <a href="tel:+56928804757">+56 9 2880 4757</a></p>
+        <p class="peq">Proyecto de práctica: precios y productos son de demostración.</p>
+      </div>
+      <form class="rv" id="formContacto" autocomplete="off" style="--delay:.12s">
+        <h3>Escríbenos</h3>
+        <label>Tu nombre<input name="nombre" required maxlength="60"></label>
+        <label>Mensaje<textarea name="mensaje" rows="3" required maxlength="400"></textarea></label>
+        <button class="btn-principal" type="submit">Enviar mensaje</button>
+      </form>
+    </div>
+    <p class="copy">© <span id="anio"></span> Keny Sweets · Diseñado por <a href="https://github.com/wilkenymontero01-hash" target="_blank" rel="noopener">Wilkeny Montero</a></p>
+  </footer>
+
+  <!-- Pedido -->
+  <dialog id="carro" class="carro" aria-labelledby="t-carro">
+    <div class="carro-h"><h2 id="t-carro">Mi pedido</h2><button type="button" id="cerrarCarro" aria-label="Cerrar">✕</button></div>
+    <ul id="lineasCarro" class="lineas-c"></ul>
+    <p id="carroVacio" class="vacio-c">Aún no agregas postres. ¡Elige tus favoritos!</p>
+    <div class="carro-f">
+      <div class="tot"><span>Total</span><b id="totalCarro">$0</b></div>
+      <a id="enviarPedido" class="btn-principal" href="#" target="_blank" rel="noopener">Enviar pedido</a>
+      <button type="button" id="vaciar" class="link">Vaciar pedido</button>
+    </div>
+  </dialog>
+
+  <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>
